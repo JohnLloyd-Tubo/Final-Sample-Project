@@ -1,0 +1,52 @@
+erDiagram
+
+    RESIDENT {
+        int resident_id PK
+        string first_name
+        string last_name
+        string middle_name
+        string address
+        string contact_number
+        string meter_number
+        date date_registered
+    }
+
+    METER_READING {
+        int reading_id PK
+        int resident_id FK
+        date reading_date
+        int previous_reading
+        int current_reading
+        int consumption
+    }
+
+    BILL {
+        int bill_id PK
+        int reading_id FK
+        string bill_month
+        decimal amount_due
+        date due_date
+        string bill_status
+    }
+
+    PAYMENT {
+        int payment_id PK
+        int bill_id FK
+        date payment_date
+        decimal amount_paid
+        string payment_method
+        string received_by
+    }
+
+    ADMIN {
+        int admin_id PK
+        string username
+        string password
+        string full_name
+        string role
+    }
+
+    RESIDENT ||--o{ METER_READING : has
+    METER_READING ||--|| BILL : generates
+    BILL ||--o{ PAYMENT : paid_by
+    ADMIN ||--o{ PAYMENT : records
