@@ -1,0 +1,277 @@
+/* AquaFlow | Unique Water Bill Management Theme */
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f4f8 0%, #e2eaf1 100%);
+}
+
+/* Fluid Sidebar */
+.sidebar {
+  width: 260px;
+  background: linear-gradient(180deg, #1a3a5f 0%, #0d1b2a 100%);
+  color: white;
+  padding: 30px 0;
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+}
+
+.sidebar nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar nav ul li {
+  margin: 8px 20px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.sidebar nav ul li:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateX(5px);
+}
+
+.sidebar nav ul li a {
+  color: #a0aec0;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.sidebar nav ul li a:hover {
+  color: #00f2fe;
+}
+
+/* Content Area */
+.content {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+}
+
+.content h1 {
+  font-size: 1.8rem;
+  color: #1a3a5f;
+  margin-bottom: 30px;
+  font-weight: 700;
+  border-left: 5px solid #4facfe;
+  padding-left: 15px;
+}
+
+/* Stats Cards */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+  border: 1px solid rgba(79, 172, 254, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(79, 172, 254, 0.15);
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #718096;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card p {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1a3a5f;
+  margin: 15px 0 0;
+}
+
+/* Modern Tables */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 10px;
+  background: transparent;
+}
+
+th {
+  background-color: transparent;
+  color: #718096;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 1.5px;
+  padding: 15px 20px;
+  font-weight: 700;
+}
+
+td {
+  padding: 20px;
+  background: white;
+  border-bottom: 0;
+  transition: all 0.2s ease;
+}
+
+tr td:first-child { border-radius: 15px 0 0 15px; }
+tr td:last-child { border-radius: 0 15px 15px 0; }
+
+tr:hover td {
+  background-color: #f8fafc;
+  transform: scale(1.01);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  z-index: 1;
+}
+
+/* Forms */
+.form-container {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  max-width: 600px;
+  margin-bottom: 40px;
+  border: 1px solid #e2e8f0;
+}
+
+.form-container h3 {
+  margin-top: 0;
+  color: #1a3a5f;
+  margin-bottom: 25px;
+  font-size: 1.2rem;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group input, .form-group select {
+  width: 100%;
+  padding: 12px 18px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  border: 1.5px solid #e2e8f0;
+  background: #f8fafc;
+  transition: all 0.3s;
+  font-size: 0.95rem;
+}
+
+.form-group input:focus {
+  border-color: #4facfe;
+  background: white;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(79, 172, 254, 0.1);
+}
+
+/* Buttons */
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(79, 172, 254, 0.3);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(79, 172, 254, 0.4);
+  filter: brightness(1.1);
+}
+
+button.delete {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5253 100%);
+  box-shadow: 0 4px 15px rgba(238, 82, 83, 0.3);
+}
+
+button.delete:hover {
+  box-shadow: 0 6px 20px rgba(238, 82, 83, 0.4);
+}
+
+button[type="button"] {
+  background: #edf2f7;
+  color: #4a5568;
+  box-shadow: none;
+}
+
+button[type="button"]:hover {
+  background: #e2e8f0;
+}
+
+/* Search and Sort Specific Styling */
+.search-container input {
+  background: white !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.02) !important;
+}
+
+.sort-container button {
+  background: white !important;
+  color: #1a3a5f !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.02) !important;
+}
+
+.sort-container button:hover {
+  background: #f8fafc !important;
+}
+
+/* Status Badges */
+td span[style*="color: green"], .bill-status-paid {
+  background: #def7ec;
+  color: #03543f !important;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  display: inline-block;
+}
+
+td span[style*="color: red"], .bill-status-unpaid {
+  background: #fde8e8;
+  color: #9b1c1c !important;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  display: inline-block;
+}
